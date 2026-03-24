@@ -12,7 +12,7 @@
 - `knowledge_base.py`: 3GPP 표준 문서를 기반으로 답변하는 지식 베이스 (RAG)
 - `troubleshooter.py`: 장애 로그를 분석하여 원인을 찾는 RCA 에이전트
 - `benchmarker.py`: AI 에이전트의 답변을 'Golden Answer'와 비교하여 점수를 매기는 검증기
-- `docs/concept_visualization.md`: **비주얼 컨셉 및 아키텍처 설명 자료 (그림 포함)**
+- [**비주얼 컨셉 및 아키텍처 설명 자료 (그림 포함)**](./docs/concept_visualization.md) 👈 **핵심 비전 확인**
 - `data/`: 3GPP 표준 문서 스니펫 및 테스트용 네트워크 로그
 
 ## 설치 및 실행 방법
@@ -25,7 +25,6 @@ pip install -r requirements.txt
 ### 2. 데모 실행
 기본적으로 **MOCK 모드**로 실행되어 별도의 OpenAI API 키 없이도 로직 확인이 가능합니다.
 ```bash
-cd telecom_ai_prototype
 python3 main.py
 ```
 
